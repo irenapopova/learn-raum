@@ -1,0 +1,161 @@
+.carousel {
+  position: relative;
+  border-radius: 0;
+  overflow: hidden;
+  border: none;
+  box-shadow: var(--layout-shadow);
+}
+
+.slides {
+  position: relative;
+  min-height: 520px;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.active {
+  opacity: 1;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(10, 15, 30, 0.78), rgba(10, 15, 30, 0.35));
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 120px 24px 140px;
+  margin: 0 auto;
+  text-align: center;
+  color: #f8fafc;
+  display: grid;
+  gap: 18px;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  font-weight: 700;
+}
+
+.body {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(248, 250, 252, 0.9);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 12px;
+  background: var(--layout-accent);
+  color: var(--layout-accent-contrast);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(248, 250, 252, 0.6);
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 600;
+  background: rgba(15, 23, 42, 0.25);
+}
+
+.controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot,
+.dotActive {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(248, 250, 252, 0.4);
+  cursor: pointer;
+}
+
+.dotActive {
+  background: #f8fafc;
+}
+
+@media (max-width: 900px) {
+  .slides {
+    min-height: 420px;
+  }
+
+  .content {
+    padding: 90px 20px 120px;
+  }
+}
+
+@media (max-width: 700px) {
+  .slides {
+    min-height: 360px;
+  }
+
+  .content {
+    padding: 72px 18px 96px;
+    gap: 14px;
+  }
+
+  .title {
+    font-size: clamp(1.9rem, 6vw, 2.4rem);
+  }
+
+  .body {
+    font-size: 1rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .slides {
+    min-height: 320px;
+  }
+
+  .content {
+    padding: 64px 16px 84px;
+  }
+
+  .primary,
+  .secondary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,83 @@
+.slider {
+  display: grid;
+  gap: 16px;
+  margin-top: -1px;
+}
+
+.slide {
+  position: relative;
+  border-radius: 0;
+  min-height: 320px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  border: none;
+  box-shadow: var(--layout-shadow);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(11, 18, 32, 0.7), rgba(11, 18, 32, 0.2));
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 32px;
+  max-width: 520px;
+  color: #f8fafc;
+  display: grid;
+  gap: 12px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: rgba(248, 250, 252, 0.7);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(248, 250, 252, 0.85);
+}
+
+.hub {
+  color: #ef4444;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.dot,
+.dotActive {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(248, 250, 252, 0.4);
+}
+
+.dotActive {
+  background: #f8fafc;
+}
+
+@media (max-width: 720px) {
+  .slide {
+    min-height: 260px;
+  }
+
+  .content {
+    padding: 24px;
+  }
+}

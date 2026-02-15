@@ -1,0 +1,157 @@
+.footerLogoWrap {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.footerLogo {
+  width: 130px;
+  height: 130px;
+  border-radius: 999px;
+  object-fit: cover;
+  display: block;
+  background: #ffffff;
+  border: 2px solid rgba(249, 115, 22, 0.6);
+  box-shadow: 0 0 0 6px rgba(249, 115, 22, 0.2);
+}
+
+.footerTop {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footerTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--layout-shell-fg);
+}
+
+.footerTitle span {
+  color: #ef4444;
+}
+
+.footerLinks {
+  display: grid;
+  gap: 20px;
+}
+
+.linksColumn {
+  margin-left: 24px;
+}
+
+.footerHeading {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--layout-shell-fg-muted);
+}
+
+.linkColumn {
+  display: grid;
+  gap: 8px;
+}
+
+.linkColumn a {
+  text-decoration: none;
+  color: var(--layout-shell-fg-muted);
+  font-weight: 600;
+}
+
+.linkColumn a:hover {
+  color: var(--layout-shell-fg);
+}
+
+.contactList {
+  display: grid;
+  gap: 6px;
+  color: var(--layout-shell-fg-muted);
+  font-size: 0.85rem;
+}
+
+.contactList p {
+  margin: 0;
+}
+
+.socialRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.socialRow a {
+  text-decoration: none;
+  color: var(--layout-shell-fg-muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.socialRow a:hover {
+  color: var(--layout-shell-fg);
+}
+
+@media (min-width: 900px) {
+  .footerTop {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .footerLinks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .footerLinks {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .linksColumn {
+    margin-left: 0;
+  }
+}
+
+.footerBottom {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid var(--layout-shell-border);
+  padding-top: 16px;
+}
+
+.footerCopy {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--layout-shell-fg-muted);
+}
+
+.bottomLinks {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.bottomLinks a {
+  text-decoration: none;
+  color: var(--layout-shell-fg-muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.bottomLinks a:hover {
+  color: var(--layout-shell-fg);
+}
+
+@media (min-width: 900px) {
+  .footerBottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

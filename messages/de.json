@@ -1,0 +1,207 @@
+{
+  "Nav": {
+    "brand": "BildungsWerkstatt Hub",
+    "about": "Über uns",
+    "mission": "Mission",
+    "home": "Home",
+    "programs": "Programme",
+    "workshops": "Workshops",
+    "coaching": "Coaching",
+    "youth": "Jugend",
+    "contact": "Kontakt"
+  },
+  "Footer": {
+    "brand": "BildungsWerkstatt BrÃ¼cke Berlin e.V.",
+    "tagline": "Bildung, Workshops, Coaching und Integrationsunterstuetzung in Berlin.",
+    "about": "Ueber uns",
+    "contact": "Kontakt",
+    "donate": "Spenden"
+  },
+  "Home": {
+    "heroTitle": "BildungsWerkstatt Hub",
+    "heroSubtitle": "BildungsWerkstatt Brücke Berlin e.V. â Bildung, Workshops, Coaching und Integrationsunterstuetzung fuer Frauen, Kinder und Jugendliche in Berlin.",
+    "heroPrimaryCta": "Programme entdecken",
+    "heroSecondaryCta": "Kontakt",
+    "integrationsTitle": "IntegrationsAkademie",
+    "integrationsBody": "Deutschlernen, Orientierung und Unterstuetzung fuer Neuankommende in Berlin.",
+    "werkstattTitle": "BildungsWerkstatt",
+    "werkstattBody": "Praxisnahe Workshops: digitale Kompetenzen, Berufsorientierung, Community-Events und Empowerment.",
+    "lernraumTitle": "LernRaum",
+    "lernraumBody": "Sicherer Lernraum mit Mentoring, Hausaufgabenhilfe und individueller Begleitung fuer Kinder und Jugendliche.",
+    "coachingTitle": "Coaching & Jugendhilfe",
+    "coachingBody": "Wir unterstuetzen bei Lebenslaeufen, Bewerbungen und Motivationsschreiben. Ausserdem wollen wir mit Jugendamt, Schulen und sozialen Organisationen zusammenarbeiten, um Teilhabe und Chancen junger Menschen zu staerken.",
+    "coachingCta": "Coaching",
+    "youthCta": "Jugend / Jugendamt",
+    "workshopsCta": "Workshops",
+    "offersTitle": "Angebote",
+    "offersSubtitle": "Kurze, klare Lernwege mit Praxis, Begleitung und Community-Unterstuetzung.",
+    "offersItems": [
+      {
+        "title": "Skill-Workshops",
+        "body": "Praxisnahes Training zu digitalen Grundlagen,\nkreativen Medien und Berufsvorbereitung.",
+        "image": "/images/skill-workshops.png",
+        "href": "/workshops"
+      },
+      {
+        "title": "Coaching",
+        "body": "Konkrete Hilfe bei Lebenslaeufen,\nBewerbungen und Motivationsschreiben.",
+        "image": "/images/coaching.png",
+        "href": "/coaching"
+      },
+      {
+        "title": "Jugend-Mentoring",
+        "body": "Sichere Lernraeume,\nHausaufgabenhilfe und persoenliche Begleitung.",
+        "image": "/images/jugend-mentoring.png",
+        "href": "/jugend"
+      }
+    ]
+  },
+  "Contact": {
+    "eyebrow": "Kontakt",
+    "title": "Lassen Sie uns sprechen",
+    "subtitle": "Melden Sie sich fuer Programminfos, Partnerschaften oder Ehrenamt. Wir antworten in 2-3 Werktagen.",
+    "detailsTitle": "Kontaktinformationen",
+    "emailLabel": "E-Mail",
+    "phoneLabel": "Telefon",
+    "addressLabel": "Adresse",
+    "addressValue": "Berlin, Deutschland",
+    "helpTitle": "Wie wir helfen koennen",
+    "helpBody": "Sagen Sie uns, fuer welches Programm Sie sich interessieren und welche Unterstuetzung Sie benoetigen.",
+    "tagWorkshops": "Workshops",
+    "tagCoaching": "Coaching",
+    "tagYouth": "Jugendhilfe",
+    "helpNote": "Fuer schnelle Antworten sehen Sie unsere Programmuebersicht.",
+    "viewPrograms": "Programme ansehen",
+    "formTitle": "Nachricht senden",
+    "fullNameLabel": "Voller Name",
+    "fullNamePlaceholder": "Ihr Name",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "Nachricht",
+    "messagePlaceholder": "Wie koennen wir helfen?",
+    "sendButton": "Nachricht senden",
+    "formNote": "Dieses Formular ist ein Platzhalter - verbinden Sie es spaeter mit Ihrem Backend."
+  },
+  "Coaching": {
+    "title": "Coaching",
+    "subtitle": "Individuelle Begleitung bei Bewerbungen, Lebenslaeufen und beruflicher Orientierung.",
+    "supportTitle": "Wie wir unterstuetzen",
+    "supportBody": "Wir helfen bei Lebenslaeufen, Bewerbungen, Motivationsschreiben und geben Orientierung fuer den naechsten Schritt.",
+    "extraSections": [
+      {
+        "title": "Individuelle Beratung",
+        "body": "Platzhaltertext fuer diesen Abschnitt. Hier folgt spaeter eine kurze Beschreibung."
+      },
+      {
+        "title": "Praxisnahe Schritte",
+        "body": "Platzhaltertext fuer diesen Abschnitt. Hier folgt spaeter eine kurze Beschreibung."
+      },
+      {
+        "title": "Verlaessliche Begleitung",
+        "body": "Platzhaltertext fuer diesen Abschnitt. Hier folgt spaeter eine kurze Beschreibung."
+      }
+    ],
+    "focusTitle": "Schwerpunkte",
+    "focusItems": [
+      "Lebenslauf-Check und Bewerbungstraining",
+      "Motivationsschreiben und Vorstellungscoaching",
+      "Berufsorientierung und Praxisnahe Tipps",
+      "Unterstuetzung bei Formularen und Terminen"
+    ],
+    "contactTitle": "Kontakt",
+    "contactBody": "Schreiben Sie uns kurz Ihr Anliegen, wir melden uns mit einem passenden Termin."
+  },
+  "Youth": {
+    "title": "Jugend",
+    "subtitle": "Sichere Lernraeume, Mentoring und Unterstuetzung fuer Jugendliche im Bezirk Spandau.",
+    "focusTitle": "Schwerpunkte",
+    "focusItems": [
+      "Mentoring und individuelle Begleitung",
+      "Hausaufgabenhilfe und Lerncoaching",
+      "Stabile Lernraeume und Gemeinschaft",
+      "Unterstuetzung in Schule und Ausbildung"
+    ],
+    "supportTitle": "Unser Ansatz",
+    "supportBody": "Wir schaffen einen sicheren Raum, in dem Jugendliche Vertrauen aufbauen, Orientierung finden und in ihrem Tempo wachsen koennen."
+  },
+  "Workshops": {
+    "eyebrow": "Workshops",
+    "title": "Praxisnahes Lernen fuer echte Ziele",
+    "subtitle": "Unsere Workshops verbinden praktische Uebung mit Coaching, damit Teilnehmende Selbstvertrauen, berufliche Kompetenzen und Community-Verbindungen aufbauen.",
+    "requestInfo": "Infos anfragen",
+    "viewPrograms": "Alle Programme ansehen",
+    "focusTitle": "Aktuelle Schwerpunkte",
+    "focusItems": [
+      "Digitale Grundlagen und Online-Sicherheit",
+      "Bewerbungsstaerke und Karrierevorbereitung",
+      "Sprachpraxis durch Projekte",
+      "Kreative Medien und Storytelling"
+    ],
+    "viewDetails": "Details ansehen",
+    "howToJoinTitle": "So machen Sie mit",
+    "howToJoinBody": "Workshops laufen in Zyklen. Kontaktieren Sie uns fuer den naechsten Starttermin und den besten Match fuer Ihre Ziele.",
+    "stepOneLabel": "Schritt 1",
+    "stepOneBody": "Senden Sie eine kurze Nachricht zu Ihren Interessen.",
+    "stepTwoLabel": "Schritt 2",
+    "stepTwoBody": "Wir vereinbaren einen kurzen Kennenlern-Call oder Besuch.",
+    "stepThreeLabel": "Schritt 3",
+    "stepThreeBody": "Starten Sie Ihren Workshop-Zyklus in einer unterstuetzenden Gruppe."
+  },
+  "Programs": {
+    "eyebrow": "Programme",
+    "title": "Lernwege fÃ¼r jede Lebensphase",
+    "subtitle": "Entdecken Sie unsere Kernprogramme und finden Sie die passende Unterstuetzung fuer Ihre Ziele und die Community.",
+    "contactCta": "Kontakt aufnehmen",
+    "learnMore": "Mehr erfahren"
+  },
+  "WorkshopDetail": {
+    "breadcrumb": "Workshops",
+    "askButton": "Zu diesem Workshop anfragen",
+    "backButton": "Zurueck zu allen Workshops",
+    "formatLabel": "Format",
+    "learnTitle": "Was Sie lernen",
+    "audienceTitle": "Fuer wen es ist",
+    "audienceBody": "Fuer Lernende, die einen strukturierten, unterstuetzenden Raum zum Ueben und Staerken suchen. Wir passen jeden Zyklus an die Ziele der Teilnehmenden an."
+  },
+  "ProgramDetail": {
+    "breadcrumb": "Programme",
+    "askButton": "Zu diesem Programm anfragen",
+    "backButton": "Zurueck zu allen Programmen",
+    "formatLabel": "Format",
+    "highlightsTitle": "Highlights",
+    "howToJoinTitle": "So machen Sie mit",
+    "howToJoinBody": "Melden Sie sich mit Ihren Zielen. Wir empfehlen den besten naechsten Schritt und einen passenden Zeitplan."
+  },
+  "About": {
+    "title": "Ueber BildungsWerkstatt Hub",
+    "introOne": "BildungsWerkstatt Hub ist eine inklusive Bildungs- und Integrationsinitiative in Berlin-Spandau. Das Projekt schafft sichere Lernraeume fuer Frauen, Jugendliche und internationale Communities â besonders fuer junge Frauen, Migrantinnen und Menschen mit gesundheitlichen oder sozialen Herausforderungen.",
+    "introTwo": "Unser Ziel ist es, durch Sprachlernen, Mentoring, Workshops und praktische Unterstuetzung eine starke Gemeinschaftsbrücke zu bauen. Wir glauben, dass Integration durch Teilhabe, Empowerment und Zugang zu Bildung waechst.",
+    "missionTitle": "Unsere Mission",
+    "missionBody": "In vielen Berliner Kiezen, besonders in Spandau, stehen junge Menschen und Frauen vor Huerden bei Sprache, Bildung und sozialer Teilhabe. BildungsWerkstatt Hub reagiert darauf mit niedrigschwelligen Programmen, die Lernen, Community und persoenliche Entwicklung verbinden.",
+    "missionList": [
+      "Deutschpraxis und Integration (SprachWerkstatt)",
+      "Bildungsberatung und Bewerbungscoaching (IntegrationsAkademie)",
+      "Workshops und digitale Kompetenzen (BildungsWerkstatt)",
+      "Sichere Mentoringraeume fuer Jugendliche (LernRaum Jugend)",
+      "Inklusive Unterstuetzung fuer Frauen und junge Frauen, auch mit gesundheitlichen Herausforderungen oder Behinderungen (FrauenWerkstatt)"
+    ],
+    "supportTitle": "Wen wir unterstuetzen",
+    "supportList": [
+      "Frauen mit Migrationshintergrund",
+      "Jugendliche und junge Menschen",
+      "Internationale Familien",
+      "Junge Frauen mit gesundheitlichen oder sozialen Herausforderungen",
+      "Frauen mit Behinderungen, die inklusive Community-Raeume suchen"
+    ],
+    "approachTitle": "Unser Ansatz",
+    "approachBodyOne": "BildungsWerkstatt Hub arbeitet communitybasiert und inklusiv. Wir bieten Bildungs- und Empowermentprogramme â keine medizinischen oder therapeutischen Angebote â und staerken Selbststaendigkeit, Selbstvertrauen und soziale Teilhabe.",
+    "approachBodyTwo": "Durch Kooperationen mit lokalen Partnern, Schulen und Jugendhilfe wollen wir zu einem inklusiveren und unterstuetzenden Umfeld in Berlin-Spandau beitragen.",
+    "visionTitle": "Vision",
+    "visionBody": "Unsere langfristige Vision ist ein nachhaltiger Lern- und Community-Hub, in dem Bildung, Integration und Empowerment zusammenkommen â und Brücken zwischen Menschen, Kulturen und Chancen entstehen."
+  },
+  "MissionPage": {
+    "title": "Brücken bauen durch Bildung, Inklusion und Gemeinschaft",
+    "bodyOne": "BildungsWerkstatt Hub wurde geschaffen, um reale Herausforderungen in Berliner Communities zu adressieren â Sprachbarrieren, soziale Isolation und eingeschraenkten Bildungszugang fuer Frauen und junge Menschen. Unsere Mission ist es, Lernen in Empowerment zu verwandeln und einen sicheren, inklusiven Raum zu schaffen, in dem Integration zu einer gemeinsamen Reise wird.",
+    "bodyTwo": "Durch SprachWerkstatt, IntegrationsAkademie und communitybasierte Workshops unterstuetzen wir junge Frauen, Familien und Einzelpersonen â auch Menschen mit gesundheitlichen Herausforderungen oder Behinderungen â dabei, ihre Stimme, ihr Selbstvertrauen und neue Chancen zu entdecken.",
+    "highlight": "Bildung ist nicht nur Wissen â sie ist Teilhabe, Wuerde und Zugehoerigkeit."
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "Nav": {
+    "brand": "BildungsWerkstatt Hub",
+    "about": "About",
+    "mission": "Mission",
+    "home": "Home",
+    "programs": "Programs",
+    "workshops": "Workshops",
+    "coaching": "Coaching",
+    "youth": "Youth",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "brand": "BildungsWerkstatt Bruecke Berlin e.V.",
+    "tagline": "Education, workshops, coaching, and integration support in Berlin.",
+    "about": "About",
+    "contact": "Contact",
+    "donate": "Donate"
+  },
+  "Home": {
+    "heroTitle": "BildungsWerkstatt Hub",
+    "heroSubtitle": "BildungsWerkstatt Bruecke Berlin e.V. — education, workshops, coaching and integration support for women, children and youth in Berlin.",
+    "heroPrimaryCta": "Explore Programs",
+    "heroSecondaryCta": "Contact",
+    "integrationsTitle": "IntegrationsAkademie",
+    "integrationsBody": "German learning, orientation, and support for newcomers in Berlin.",
+    "werkstattTitle": "BildungsWerkstatt",
+    "werkstattBody": "Hands-on workshops: digital skills, career orientation, community events and empowerment.",
+    "lernraumTitle": "LernRaum",
+    "lernraumBody": "Safe learning space with mentoring, homework help, and individual support for children and youth.",
+    "coachingTitle": "Coaching & Youth Support",
+    "coachingBody": "We support CV writing, applications (Bewerbungen), and motivation letters (Motivationsschreiben). We also aim to cooperate with the Jugendamt, schools and social organizations to strengthen young people’s participation and opportunities.",
+    "coachingCta": "Coaching",
+    "youthCta": "Youth / Jugendamt",
+    "workshopsCta": "Workshops",
+    "offersTitle": "Offers",
+    "offersSubtitle": "Short, focused learning paths that combine practice, guidance, and community support.",
+    "offersItems": [
+      {
+        "title": "Skill workshops",
+        "body": "Hands-on sessions for digital basics,\ncreative media, and career readiness.",
+        "image": "/images/skill-workshops.png",
+        "href": "/workshops"
+      },
+      {
+        "title": "Coaching support",
+        "body": "Practical help with CVs,\napplications, and motivation letters.",
+        "image": "/images/coaching.png",
+        "href": "/coaching"
+      },
+      {
+        "title": "Youth mentoring",
+        "body": "Safe learning spaces,\nhomework help, and personal guidance.",
+        "image": "/images/jugend-mentoring.png",
+        "href": "/jugend"
+      }
+    ]
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Let's connect",
+    "subtitle": "Reach out for program information, partnership ideas, or volunteer opportunities. We respond within 2-3 business days.",
+    "detailsTitle": "Contact details",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address",
+    "addressValue": "Berlin, Germany",
+    "helpTitle": "How we can help",
+    "helpBody": "Tell us which program you're interested in and what support you need.",
+    "tagWorkshops": "Workshops",
+    "tagCoaching": "Coaching",
+    "tagYouth": "Youth Support",
+    "helpNote": "For quick answers, check our program overview.",
+    "viewPrograms": "View Programs",
+    "formTitle": "Send a message",
+    "fullNameLabel": "Full name",
+    "fullNamePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "How can we help?",
+    "sendButton": "Send message",
+    "formNote": "This form is a layout stub - connect it to your backend when ready."
+  },
+  "Coaching": {
+    "title": "Coaching",
+    "subtitle": "Individual support with applications, CVs, and career orientation.",
+    "supportTitle": "How we support",
+    "supportBody": "We help with CVs, applications, motivation letters, and provide guidance for the next step.",
+    "extraSections": [
+      {
+        "title": "Personal Guidance",
+        "body": "Placeholder text for this section. A short description will be added later."
+      },
+      {
+        "title": "Practical Steps",
+        "body": "Placeholder text for this section. A short description will be added later."
+      },
+      {
+        "title": "Reliable Support",
+        "body": "Placeholder text for this section. A short description will be added later."
+      }
+    ],
+    "focusTitle": "Focus areas",
+    "focusItems": [
+      "CV review and application training",
+      "Motivation letters and interview coaching",
+      "Career orientation and practical tips",
+      "Help with forms and appointments"
+    ],
+    "contactTitle": "Contact",
+    "contactBody": "Send us a short message and we will suggest a suitable appointment."
+  },
+  "Youth": {
+    "title": "Youth",
+    "subtitle": "Safe learning spaces, mentoring, and support for young people in Berlin-Spandau.",
+    "focusTitle": "Focus areas",
+    "focusItems": [
+      "Mentoring and individual guidance",
+      "Homework help and learning coaching",
+      "Stable learning spaces and community",
+      "Support for school and training"
+    ],
+    "supportTitle": "Our approach",
+    "supportBody": "We create a safe space where young people build trust, find orientation, and grow at their own pace."
+  },
+  "Workshops": {
+    "eyebrow": "Workshops",
+    "title": "Practical learning for real-life goals",
+    "subtitle": "Our workshops blend hands-on practice with coaching so participants build confidence, career skills, and community connections.",
+    "requestInfo": "Request info",
+    "viewPrograms": "View all programs",
+    "focusTitle": "Current focus areas",
+    "focusItems": [
+      "Digital basics & online confidence",
+      "Career readiness and applications",
+      "Language practice through projects",
+      "Creative media and storytelling"
+    ],
+    "viewDetails": "View details",
+    "howToJoinTitle": "How to join",
+    "howToJoinBody": "Workshops run in cycles. Contact us to find the next available start date and the best match for your goals.",
+    "stepOneLabel": "Step 1",
+    "stepOneBody": "Send a short message about your interests.",
+    "stepTwoLabel": "Step 2",
+    "stepTwoBody": "We schedule a quick introduction call or visit.",
+    "stepThreeLabel": "Step 3",
+    "stepThreeBody": "Start your workshop cycle with a supportive group."
+  },
+  "Programs": {
+    "eyebrow": "Programs",
+    "title": "Learning paths for every stage",
+    "subtitle": "Explore our core programs and find the right support for your goals and community needs.",
+    "contactCta": "Contact us",
+    "learnMore": "Learn more"
+  },
+  "WorkshopDetail": {
+    "breadcrumb": "Workshops",
+    "askButton": "Ask about this workshop",
+    "backButton": "Back to all workshops",
+    "formatLabel": "Format",
+    "learnTitle": "What you will learn",
+    "audienceTitle": "Who it is for",
+    "audienceBody": "Learners who want a supportive, structured space to practice and build confidence. We tailor each cycle to participant goals."
+  },
+  "ProgramDetail": {
+    "breadcrumb": "Programs",
+    "askButton": "Ask about this program",
+    "backButton": "Back to all programs",
+    "formatLabel": "Format",
+    "highlightsTitle": "Highlights",
+    "howToJoinTitle": "How to join",
+    "howToJoinBody": "Reach out to share your goals. We will recommend the best next step and timeline for you."
+  },
+  "About": {
+    "title": "About BildungsWerkstatt Hub",
+    "introOne": "BildungsWerkstatt Hub is an inclusive education and integration initiative based in Berlin-Spandau. The project creates safe learning spaces for women, youth, and international communities — especially for young women, migrants, and people facing health or social challenges.",
+    "introTwo": "Our goal is to build a strong community bridge through language learning, mentoring, workshops, and practical support. We believe that integration grows through participation, empowerment, and access to education.",
+    "missionTitle": "Our Mission",
+    "missionBody": "In many Berlin communities, especially in Spandau, young people and women face barriers to language learning, education, and social participation. BildungsWerkstatt Hub responds to this need by offering low-threshold programs that combine learning, community, and personal development.",
+    "missionList": [
+      "German language practice and integration (SprachWerkstatt)",
+      "Educational guidance and application coaching (IntegrationsAkademie)",
+      "Workshops and digital skills (BildungsWerkstatt)",
+      "Safe mentoring spaces for youth (LernRaum Jugend)",
+      "Inclusive support for women and young women, including those with health challenges or disabilities (FrauenWerkstatt)"
+    ],
+    "supportTitle": "Who We Support",
+    "supportList": [
+      "Women with migration backgrounds",
+      "Young people and teenagers",
+      "International families",
+      "Young women facing health or social challenges",
+      "Women with disabilities seeking inclusive community spaces"
+    ],
+    "approachTitle": "Our Approach",
+    "approachBodyOne": "BildungsWerkstatt Hub follows a community-based and inclusive approach. We provide educational and empowerment programs — not medical or therapeutic services — and aim to strengthen independence, confidence, and social participation.",
+    "approachBodyTwo": "Through cooperation with local partners, schools, and youth services, we want to contribute to a more inclusive and supportive environment in Berlin-Spandau.",
+    "visionTitle": "Vision",
+    "visionBody": "Our long-term vision is to create a sustainable learning and community hub where education, integration, and empowerment come together — building bridges between people, cultures, and opportunities."
+  },
+  "MissionPage": {
+    "title": "Building Bridges Through Education, Inclusion and Community",
+    "bodyOne": "BildungsWerkstatt Hub was created to respond to real challenges within Berlin communities — language barriers, social isolation, and limited access to education for women and young people. Our mission is to transform learning into empowerment and create a safe, inclusive space where integration becomes a shared journey.",
+    "bodyTwo": "Through SprachWerkstatt, IntegrationsAkademie and community-driven workshops, we support young women, families and individuals — including those facing health challenges or disabilities — to rediscover their voice, confidence and opportunities.",
+    "highlight": "Education is not only knowledge — it is participation, dignity and belonging."
+  }
+}

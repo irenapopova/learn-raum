@@ -1,0 +1,64 @@
+.switcher {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--layout-shell-border);
+  background: var(--layout-shell-bg);
+  color: var(--layout-shell-fg);
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trigger:focus {
+  outline: 2px solid var(--layout-shell-fg);
+  outline-offset: 2px;
+}
+
+.chevron {
+  font-size: 0.65rem;
+  opacity: 0.7;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 120px;
+  display: grid;
+  gap: 4px;
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid var(--layout-shell-border);
+  background: var(--layout-shell-bg);
+  box-shadow: var(--layout-shadow);
+  z-index: 20;
+}
+
+.option {
+  border: none;
+  background: transparent;
+  color: var(--layout-shell-fg);
+  text-align: left;
+  padding: 6px 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.option:hover {
+  background: var(--layout-shell-border);
+}
+
+.active {
+  background: var(--layout-shell-fg);
+  color: var(--layout-shell-bg);
+}

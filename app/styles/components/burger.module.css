@@ -1,0 +1,55 @@
+.button {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--layout-shell-border) 70%, transparent);
+  background: var(--layout-shell-bg);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background: color-mix(in srgb, var(--layout-shell-bg) 75%, white);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.bar {
+  width: 22px;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--layout-shell-fg);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  transform-origin: center;
+}
+
+.button[data-open="true"] .bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.button[data-open="true"] .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.button[data-open="true"] .bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

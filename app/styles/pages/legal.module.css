@@ -1,0 +1,47 @@
+.page {
+  margin: 0 auto;
+  max-width: 900px;
+  padding: 56px 24px 96px;
+  display: grid;
+  gap: 28px;
+}
+
+.header {
+  display: grid;
+  gap: 12px;
+  text-align: left;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  color: var(--layout-fg-muted);
+  margin: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+}
+
+.lead {
+  margin: 0;
+  max-width: 680px;
+  color: var(--layout-fg-muted);
+  line-height: 1.7;
+}
+
+.card {
+  background: var(--layout-surface);
+  border: 1px solid var(--layout-border);
+  border-radius: 20px;
+  padding: 20px 22px;
+  box-shadow: var(--layout-shadow);
+}
+
+.card p {
+  margin: 0;
+  color: var(--layout-fg-muted);
+  line-height: 1.7;
+}
